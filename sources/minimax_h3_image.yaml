@@ -1,4 +1,4 @@
-description: "MiniMax-H3-Image (pruned INT8) for text-to-image generation and image editing, with prompt expansion"
+description: "MiniMax-H3-Image (pruned INT8) for text-to-image generation and image editing, with prompt expansion and character swap LoRA"
 source: "https://docs.comfy.org/tutorials/image/minimax/minimax-h3-image"
 downloads:
   - url: "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/main/diffusion_models/minimax_h3_image_pruned_int8_convrot.safetensors"
@@ -9,3 +9,5 @@ downloads:
     dest: "models/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors"
   - url: "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/main/vae/minimax_h3_image_vae_fp16.safetensors"
     dest: "models/vae/minimax_h3_image_vae_fp16.safetensors"
+  - url: "https://huggingface.co/akatz-ai/MiniMax-H3-Image-Character-Swap-LoRA/resolve/main/h3_image_character_swap_v1.safetensors"
+    dest: "models/loras/h3_image_character_swap_v1.safetensors"
